@@ -71,22 +71,6 @@ SOURCE "Assignment 3 - SQL/StudentCourseEnrollment.sql";
 
 You can also run the scripts in a MySQL client after opening the required file.
 
-## Clone the Repository
-
-```bash
-git clone https://github.com/Dinesh8778/hcl.git
-cd hcl
-```
-
-## Contributing
-
-Contributions are welcome:
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Add or update an assignment.
-4. Open a pull request with a short description of the changes.
-
 ## Author
 
 [Dinesh8778](https://github.com/Dinesh8778)
